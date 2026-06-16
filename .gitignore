@@ -1,0 +1,8 @@
+# Build/Temporary archives
+*.zip
+*.tar.gz
+*.rar
+
+# OS metadata
+.DS_Store
+Thumbs.db
